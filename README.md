@@ -9,6 +9,15 @@ A calm, local-first notes app for Android. Write in a distraction-free editor, k
 together with color-coded and shape-coded tags, and shape your home screen with pins, favorites,
 and archives. Everything is stored on-device in a Room database — no account, no network.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/1.png" alt="Home screen with pinned and recent notes, filters, and tags" width="23%" />
+  <img src="screenshots/2.png" alt="Note editor with colour palette and tags" width="23%" />
+  <img src="screenshots/3.png" alt="Tag picker sheet for assigning tags to a note" width="23%" />
+  <img src="screenshots/4.png" alt="Creating a new tag with colour and shape" width="23%" />
+</p>
+
 ## Features
 
 - **Autosaving editor** — debounced writes while you type, flushed on background, and blank notes
