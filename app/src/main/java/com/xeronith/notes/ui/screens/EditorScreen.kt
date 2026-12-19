@@ -326,12 +326,7 @@ private fun EditorContent(
                         Box(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .defaultMinSize(minHeight = 360.dp)
-                                .clickable(
-                                    interactionSource = remember { MutableInteractionSource() },
-                                    indication = null,
-                                    onClick = { bodyFocus.requestFocus() },
-                                ),
+                                .defaultMinSize(minHeight = 360.dp),
                             contentAlignment = Alignment.TopStart,
                         ) {
                             if (state.content.isEmpty()) {
